@@ -3,9 +3,11 @@
 **/*.rs.bk
 *.pdb
 
-# Compiled binaries and runtime DLLs
+# Compiled binaries and runtime DLLs (keep root HandDesk.exe & DirectML.dll for zero-setup launch)
 *.exe
 *.dll
+!HandDesk.exe
+!DirectML.dll
 
 # Logs and crash dumps
 *.log
